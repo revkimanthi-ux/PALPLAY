@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="palplay-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C111E" />
+      <stop offset="100%" stop-color="#07080C" />
+    </linearGradient>
+    <linearGradient id="palplay-accent" x1="128" y1="120" x2="400" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#palplay-bg)" />
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="rgba(255,255,255,0.08)" stroke-width="4" />
+  <path d="M164 132C164 118.4 178.9 110.1 190.5 117.2L388.5 239.2C399.5 246 399.5 262 388.5 268.8L190.5 390.8C178.9 397.9 164 389.6 164 376V132Z" fill="url(#palplay-accent)" />
+  <path d="M196 196V316L294 256L196 196Z" fill="#07080C" opacity="0.28" />
+</svg>

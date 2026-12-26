@@ -1,0 +1,6 @@
+{
+  "name": "PALPLAY",
+  "description": "Entertainment, Your Way. A unified movie and television streaming platform with discovery, watchlists, viewing progress, offline downloads, and authorized source management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
